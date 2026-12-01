@@ -7,7 +7,7 @@ const Index = () => {
   const { progress } = useGameProgress();
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-background via-background to-primary/10 px-4 py-6">
+    <div className="min-h-screen bg-gradient-to-b from-background via-background to-primary/10 px-4 pt-24 pb-6">
       {/* Header */}
       <header className="mx-auto max-w-2xl">
         <div className="flex items-center justify-between">
